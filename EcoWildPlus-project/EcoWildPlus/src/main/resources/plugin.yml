@@ -1,0 +1,32 @@
+name: EcoWildPlus
+version: '${version}'
+main: com.ecowild.EcoWildPlus
+api-version: '26.3'
+description: EcoWild 확장 - 홈/top/tpa/별칭
+commands:
+  홈:
+    description: 홈 시스템
+    usage: /홈 [설정|삭제|정보] [이름]
+    aliases: [home]
+  top:
+    description: 안전한 지상으로 이동
+  tpa:
+    description: 순간이동 요청
+    usage: /tpa <닉네임>
+  tpaccept:
+    description: 요청 수락
+  tpdeny:
+    description: 요청 거절
+  tpacancel:
+    description: 요청/이동 취소
+  닉네임설정:
+    description: 별칭 설정(관리자)
+    usage: /닉네임설정 <실제닉네임> <별칭>
+  닉네임삭제:
+    description: 별칭 삭제(관리자)
+    usage: /닉네임삭제 <실제닉네임>
+  닉네임목록:
+    description: 별칭 목록(관리자)
+permissions:
+  ecowild.nickname.admin:
+    default: op

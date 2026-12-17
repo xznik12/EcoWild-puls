@@ -1,0 +1,9 @@
+homes:
+  max: 1          # 기본 홈 개수
+tpa:
+  timeout-seconds: 60   # 요청 자동 만료
+  warmup-seconds: 3     # 수락 후 대기
+# 별칭 검색을 적용할 플러그인 이름(해당 플러그인의 명령어에서만 별칭 → 실제 닉네임 변환)
+alias-plugins:
+  - EcoWild
+  - EcoWildPlus
